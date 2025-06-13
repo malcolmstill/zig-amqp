@@ -1,6 +1,8 @@
 .{
-    .name = "amqp",
+    .name = .amqp,
     .version = "0.0.0",
+    .fingerprint = 0x84f02e825101cf63,
+    .minimum_zig_version = "0.14.0",
 
     .dependencies = .{},
 
